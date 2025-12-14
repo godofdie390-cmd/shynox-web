@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shynox – Zenitsuon Edition</title>
+
+  <style>
+    :root {
+      --yellow: #ffd166;
+      --orange: #ff9e2a;
+      --dark: #0b0b0d;
+      --darker: #050506;
+      --glass: rgba(255, 209, 102, 0.06);
+      --card: rgba(255, 209, 102, 0.12);
+      --muted: #d6d6d6;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--darker), #111111 80%);
+      color: white;
+      font-family: "IRANSans", "Segoe UI", sans-serif;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 20px 30px;
+      background: linear-gradient(90deg, var(--dark), #131313, var(--dark));
+      border-bottom: 1px solid rgba(255, 209, 102, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--yellow);
+      letter-spacing: 1px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--yellow), var(--orange));
+      text-decoration: none;
+      color: black;
+      font-weight: 700;
+      box-shadow: 0 0 15px rgba(255, 209, 102, 0.5);
+    }
+
+    /* اسلایدر */
+    .slides {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+      padding: 20px 40px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+
+    .slide {
+      min-width: 340px;
+      background: var(--card);
+      border: 1px solid rgba(255, 209, 102, 0.25);
+      border-radius: 16px;
+      padding: 20px;
+      scroll-snap-align: start;
+      box-shadow: 0 0 20px rgba(255, 209, 102, 0.12);
+      backdrop-filter: blur(4px);
+      transition: 0.3s;
+    }
+
+    .slide:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 35px rgba(255, 209, 102, 0.35);
+    }
+
+    .slide h2 {
+      color: var(--yellow);
+      font-size: 22px;
+      margin-top: 0;
+    }
+
+    .slide p {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    .footer-tag {
+      margin-top: 12px;
+      font-weight: 800;
+      text-align: left;
+      color: var(--orange);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      margin-top: 40px;
+      border-top: 1px solid rgba(255, 209, 102, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Shynox ⚡</div>
+  <a class="btn" href="#">ورود به سرور</a>
+</header>
+
+<!-- اسلایدها -->
+<div class="slides">
+
+  <!-- BedWars -->
+  <div class="slide">
+    <h2>🔥 BedWars – نبرد سرعت و استراتژی</h2>
+    <p>
+      BedWars یکی از پرطرفدارترین مودهای Shynox است.
+      در این مود باید از تخت خود محافظت کنید، هم‌زمان به رقبا حمله کنید
+      و با منابعی که جمع می‌کنید (آیرون، گلد، دیاموند و امرالد)
+      دفاع و حمله‌تان را تقویت کنید.
+      مسابقات، Rushهای حرفه‌ای، پل‌زدن، کامبو و clutch این مود را
+      به یکی از هیجان‌انگیزترین بخش‌های سرور تبدیل می‌کند.
+    </p>
+    <div class="footer-tag">⚡ ساخته شده توسط: Zenitsuon</div>
+  </div>
+
+  <!-- SMP -->
+  <div class="slide">
+    <h2>🌍 SMP – دنیای بقا و پیشرفت</h2>
+    <p>
+      SMP جایی است که بازیکن‌ها در یک دنیای مشترک کنار هم زندگی می‌کنند،
+      بیس می‌سازند، فارم ایجاد می‌کنند و در رویدادها شرکت می‌کنند.
+      سیستم اقتصاد، ساخت‌وساز آزاد، باس‌فایت‌ها و تجارت بین بازیکن‌ها
+      این بخش را به یک دنیای کامل و زنده تبدیل کرده.
+      این مود برای کسانی ساخته شده که دنبال ماجراجویی طولانی‌مدت هستند.
+    </p>
+    <div class="footer-tag">⚡ ساخته شده توسط: Zenitsuon</div>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Shynox – Zenitsuon Edition
+</footer>
+
+</body>
+</html>
